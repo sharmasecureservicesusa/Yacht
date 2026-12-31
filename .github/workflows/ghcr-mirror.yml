@@ -1,22 +1,6 @@
 name: dockerhub-mirror
 
-on:
-  workflow_dispatch:
-    inputs:
-      dockerhub-repo:
-        description: 'DockerHub repository'
-        required: true
-      dest-registry:
-        description: 'Destination registry (eg. ghcr.io)'
-        required: true
-      dest-repo:
-        description: 'Destination repository (eg. username/repo)'
-        required: true
-      dry-run:
-        description: 'Dry run'
-        required: false
-        default: 'false'
-
+on: workflow_dispatch
 jobs:
   dockerhub-mirror:
     runs-on: ubuntu-latest
