@@ -1,12 +1,6 @@
 name: manual-dispatch
 
-on:
-  workflow_dispatch:
-    inputs:
-      release:
-        description: 'Tag/Release to deploy'
-        required: true
-
+on: workflow_dispatch
 jobs:
   build:
     runs-on: ubuntu-latest
